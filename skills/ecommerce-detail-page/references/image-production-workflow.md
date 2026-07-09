@@ -57,6 +57,24 @@ For 쿠팡 and 도매용 detail images, fail and regenerate a cut when:
 - The final cut is missing the product-detail/specification summary required for purchase confirmation.
 
 Regeneration direction: remove all page-number text from the image and place product details/specifications only on the final cut.
+## Final Main Image Production
+
+After all detail-page cuts are generated, QA is complete, and the HTML review/download page is created, create marketplace main product images as the final task.
+
+Requirements:
+
+- Output format: JPG.
+- Output size: exactly 1000x1000 px.
+- Background: pure white or clean white.
+- Composition: product centered, large, clear, and suitable as a main marketplace image.
+- Create one image per color/option.
+- Create one additional image that shows all colors/options together.
+- Avoid lifestyle props, heavy shadows, badges, long copy, page numbers, watermarks, frames, and unrelated objects.
+- Short color labels are allowed only when useful; otherwise keep the main images text-free.
+- Name files clearly, for example `main-red.jpg`, `main-black.jpg`, `main-transparent.jpg`, `main-white.jpg`, `main-all-colors.jpg`.
+- Include the JPG main images in the final ZIP and final delivery list.
+
+Fail and regenerate a main image if it is not 1000x1000, not JPG, has a non-white background, includes page numbers, includes crowded text, or does not clearly show the product as the main subject.
 ## HTML Review and Download Page
 
 When generated files are available locally, create an HTML page after all cuts are complete.

@@ -111,6 +111,13 @@ ASCII is only a planning blueprint. Do not output ASCII boxes, placeholder label
 └────────────────────┘
 ```
 
+## Final Main Image Output Notes
+
+- After detail-page image cuts, create 1000x1000 white-background JPG main product images.
+- Create one JPG per color/option and one JPG containing all colors/options together.
+- These main images are separate from the 9:16 detail-page cuts.
+- Main images should be product-first and clean: no page numbers, no long text, no lifestyle clutter, no decorative frames.
+- Include the main JPG image list in final delivery.
 ## Image Production Rule
 
 When the user chooses image generation, convert the approved cut plan into production prompts internally. Generate one separate image per cut, exactly matching the approved cut count. Use the product photo as the visual source if one was provided.

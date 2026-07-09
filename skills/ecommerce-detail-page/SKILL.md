@@ -354,8 +354,24 @@ C. 상품 사진 또는 사실 정보 추가 후 다시 기획
 13. Do not merge all cuts into one tall image unless explicitly requested.
 14. When all images are complete, create an HTML review page using [image-production-workflow.md](references/image-production-workflow.md). The page must show cuts in order and include download links plus a `전체 다운로드` button.
 15. Run the Korean text QA checklist before final delivery. If any cut fails, regenerate only the failed cut with a stricter prompt.
-16. Even if the user asks to move fast, show the planning output first and ask the generate-or-revise choice before starting image production.
+16. After text QA and gallery creation, create final 1000x1000 white-background JPG main product images: one per color/option plus one all-colors image.
+17. Even if the user asks to move fast, show the planning output first and ask the generate-or-revise choice before starting image production.
 
+## Final Main Product Image Task
+
+After the detail-page cut images, text QA, and HTML review/download page are complete, always create marketplace main product images as the final production task.
+
+Rules:
+
+- Create one 1000x1000 JPG main image for each product color/option.
+- Create one additional 1000x1000 JPG main image that shows all color/options together in a single image.
+- Use a pure white or clean white background.
+- The product must be the main subject, centered, large, and clearly visible.
+- Do not add lifestyle props, badges, long text, page numbers, watermarks, decorative frames, or unrelated objects.
+- Use only short option labels when needed, such as 레드, 블랙, 투명, 화이트. If marketplace policy or the user requests text-free main images, omit even those labels.
+- Save the files as JPG, not PNG, using names such as `main-red.jpg`, `main-black.jpg`, `main-transparent.jpg`, `main-white.jpg`, and `main-all-colors.jpg` when option names are known.
+- Include these main JPG files in the final output folder and ZIP along with the detail-page cuts and HTML review page.
+- If product colors/options are unknown, ask for them before final image production or create only the known options and mark missing options as 확인 필요.
 ## Final Image Standard
 
 Final detail-page images must look like real marketplace detail-page sections, not concept art:
@@ -393,6 +409,7 @@ Final detail-page images must look like real marketplace detail-page sections, n
 16. Ask whether to generate images or revise before image production.
 17. During final image production, render the approved Korean text directly inside each image and verify no cut is textless or placeholder-only.
 18. Generate all approved cut images through simultaneous parallel agents when possible, then build the sequential HTML gallery/download page and run Korean text QA.
+19. Finish every production job by creating the 1000x1000 JPG main product images and including them in the final folder/ZIP.
 
 ## Output Contract
 
@@ -441,6 +458,7 @@ Before answering, verify:
 - Final generated images pass Korean text QA: no missing text, broken Hangul, unreadable small type, English substitution, or unapproved wording.
 - Final generated images must not contain visible page numbers or page indicators.
 - Generated image files are collected into a sequential HTML gallery with per-cut downloads and a `전체 다운로드` action when local files are available.
+- Final output includes 1000x1000 JPG main product images: each color/option separately and all colors/options together.
 - Product visuals and text do not conflict with provided photos or verified facts.
 - Unverified information is not inserted as a definite claim.
 - The result contains enough buying information to resemble a Naver/Coupang marketplace detail page.
