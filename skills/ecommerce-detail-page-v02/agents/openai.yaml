@@ -1,0 +1,7 @@
+interface:
+  display_name: "상세페이지 제작 (0.2버젼)"
+  short_description: "제품 구조를 보존하는 최주임 스타일 상세페이지 제작, JPG 1MB 이하"
+  default_prompt: "Use $ecommerce-detail-page-v02 to create a Korean wholesale seven-cut detail page with strict product fidelity and exact delivery scope."
+
+policy:
+  allow_implicit_invocation: true
